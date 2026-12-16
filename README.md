@@ -1,9 +1,3 @@
-<img width="1440" height="894" alt="Screenshot 2026-12-16 at 7 04 17 PM" src="https://github.com/user-attachments/assets/750cdf64-78d9-40c2-a6e1-d694f8cdd51c" />
-<img width="1440" height="894" alt="Screenshot 2026-12-16 at 7 04 06 PM" src="https://github.com/user-attachments/assets/40be8394-30ae-487a-9fed-643e3689232d" />
-<img width="1440" height="894" alt="Screenshot 2026-12-16 at 7 03 51 PM" src="https://github.com/user-attachments/assets/ca05a1b1-234f-4be5-885d-05eb0f3b1979" />
-<img width="1440" height="894" alt="Screenshot 2026-12-16 at 7 02 59 PM" src="https://github.com/user-attachments/assets/b46aee9b-c8c6-4ad1-b1d1-7d9abe5e9e04" />
-<img width="1440" height="894" alt="Screenshot 2026-12-16 at 7 02 50 PM" src="https://github.com/user-attachments/assets/f3b9fceb-ec46-4900-8f5d-7fadc699effe" />
-# IoT-Smart-Agriculture-Monitoring
 # IoT-Enabled Smart Agriculture Monitoring System
 
 ## Project Overview
@@ -44,3 +38,9 @@ The project was developed and tested using Wokwi. Sensor readings and irrigation
 - ESP32
 - Wokwi
 - Blynk IoT
+
+<img width="1440" height="894" alt="Screenshot 2026-12-16 at 7 04 17 PM" src="https://github.com/user-attachments/assets/750cdf64-78d9-40c2-a6e1-d694f8cdd51c" />
+<img width="1440" height="894" alt="Screenshot 2026-12-16 at 7 04 06 PM" src="https://github.com/user-attachments/assets/40be8394-30ae-487a-9fed-643e3689232d" />
+<img width="1440" height="894" alt="Screenshot 2026-12-16 at 7 03 51 PM" src="https://github.com/user-attachments/assets/ca05a1b1-234f-4be5-885d-05eb0f3b1979" />
+<img width="1440" height="894" alt="Screenshot 2026-12-16 at 7 02 59 PM" src="https://github.com/user-attachments/assets/b46aee9b-c8c6-4ad1-b1d1-7d9abe5e9e04" />
+<img width="1440" height="894" alt="Screenshot 2026-12-16 at 7 02 50 PM" src="https://github.com/user-attachments/assets/f3b9fceb-ec46-4900-8f5d-7fadc699effe" />
