@@ -39,6 +39,11 @@ The project was developed and tested using Wokwi. Sensor readings and irrigation
 - Wokwi
 - Blynk IoT
 
+  ## Wokwi Simulation
+
+The project simulation was developed using Wokwi.
+https://wokwi.com/projects/483559965650817025
+
 <img width="1440" height="894" alt="Screenshot 2026-12-16 at 7 04 17 PM" src="https://github.com/user-attachments/assets/750cdf64-78d9-40c2-a6e1-d694f8cdd51c" />
 <img width="1440" height="894" alt="Screenshot 2026-12-16 at 7 04 06 PM" src="https://github.com/user-attachments/assets/40be8394-30ae-487a-9fed-643e3689232d" />
 <img width="1440" height="894" alt="Screenshot 2026-12-16 at 7 03 51 PM" src="https://github.com/user-attachments/assets/ca05a1b1-234f-4be5-885d-05eb0f3b1979" />
