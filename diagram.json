@@ -1,1 +1,37 @@
-
+{
+  "version": 1,
+  "author": "Smart Agriculture Project",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "board-esp32-devkit-c-v4", "id": "esp", "top": 0, "left": 0, "attrs": {} },
+    {
+      "type": "wokwi-dht22",
+      "id": "dht1",
+      "top": 209.1,
+      "left": -224.4,
+      "rotate": 180,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-potentiometer",
+      "id": "soil",
+      "top": 242.1,
+      "left": 241,
+      "rotate": 180,
+      "attrs": {}
+    },
+    { "type": "wokwi-photoresistor-sensor", "id": "ldr", "top": -64, "left": -277.6, "attrs": {} }
+  ],
+  "connections": [
+    [ "dht1:VCC", "esp:3V3", "red", [ "v0" ] ],
+    [ "dht1:GND", "esp:GND.1", "black", [ "v0" ] ],
+    [ "dht1:SDA", "esp:4", "green", [ "v0" ] ],
+    [ "soil:GND", "esp:GND.1", "black", [ "v-67.2", "h-268.8" ] ],
+    [ "soil:SIG", "esp:34", "green", [ "v-153.6", "h-288.4" ] ],
+    [ "soil:VCC", "esp:3V3", "red", [ "v0" ] ],
+    [ "ldr:VCC", "esp:3V3", "red", [ "h0" ] ],
+    [ "ldr:GND", "esp:GND.1", "black", [ "h0" ] ],
+    [ "ldr:AO", "esp:35", "green", [ "h0" ] ]
+  ],
+  "dependencies": {}
+}
